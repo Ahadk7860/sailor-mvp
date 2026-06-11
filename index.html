@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sailor — MVP Prototype &amp; Build Spec</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">⛵</span>
+    <span class="brand-name">Sailor</span>
+    <span class="brand-sub">MVP Prototype — engineering reference</span>
+  </div>
+  <nav class="modes" id="modes">
+    <button data-mode="proto" class="active">Prototype</button>
+    <button data-mode="flow">User Flow</button>
+    <button data-mode="spec">Build Spec</button>
+  </nav>
+  <div class="topbar-right">
+    <label class="tag-toggle"><input type="checkbox" id="ftagToggle" checked> Spec tags</label>
+    <span class="ref">Design ref: meethadi.com · Source: Sailor_MVP_Phases.pdf</span>
+  </div>
+</header>
+
+<!-- ============ MODE 1: INTERACTIVE PROTOTYPE ============ -->
+<main id="proto-view" class="proto-layout">
+
+  <aside class="screen-list">
+    <div class="sl-heading">Screens</div>
+    <div class="sl-group"><span class="phase-dot p1"></span> Phase 1 — MVP</div>
+    <button data-go="ob1">S0 · Onboarding</button>
+    <button data-go="inbox">S1 · Inbox / Buckets</button>
+    <button data-go="lead">S2 · Lead Detail</button>
+    <button data-go="followups">S3 · Auto Follow-ups</button>
+    <button data-go="reports">S4 · Daily Report</button>
+    <button data-go="settings">S5 · Settings</button>
+    <div class="sl-group"><span class="phase-dot p2"></span> Phase 2 — Bots</div>
+    <button data-go="bots">S6 · Bot Gallery</button>
+    <button data-go="builder">S7 · Bot Builder</button>
+    <div class="sl-group"><span class="phase-dot p3"></span> Phase 3 — Scale</div>
+    <button data-go="templates">S8 · Templates</button>
+    <button data-go="broadcast">S9 · Broadcasting</button>
+  </aside>
+
+  <div class="phone-wrap">
+    <div class="phone">
+      <div class="statusbar">
+        <span>9:41</span>
+        <span class="notch"></span>
+        <span class="sb-icons">▲ ▮ ◖</span>
+      </div>
+      <div id="screen" class="screen"></div>
+      <nav id="bottomnav" class="bottomnav"></nav>
+    </div>
+    <div id="toast" class="toast" hidden></div>
+  </div>
+
+  <aside id="eng-panel" class="eng-panel"></aside>
+</main>
+
+<!-- ============ MODE 2: USER FLOW MAP ============ -->
+<main id="flow-view" hidden>
+  <div class="flow-intro">
+    <h2>End-to-end user flow</h2>
+    <p>Solid arrows = user navigation. Dashed arrows = system/automation events. Colors match the phase plan: <span class="pill p1">Phase 1 — ship immediately</span> <span class="pill p2">Phase 2 — bots</span> <span class="pill p3">Phase 3 — scale</span></p>
+  </div>
+  <div id="flow-canvas" class="flow-canvas"></div>
+</main>
+
+<!-- ============ MODE 3: BUILD SPEC ============ -->
+<main id="spec-view" hidden>
+  <article id="spec-doc" class="spec-doc"></article>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
