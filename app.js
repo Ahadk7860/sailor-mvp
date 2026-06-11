@@ -101,9 +101,9 @@ const SCREENS = {
       <button class="leadcard" onclick="openLead('${l.id}')">
         <div class="avatar" style="background:${l.color}">${initials(l.name)}</div>
         <div class="body">
-          <div class="lc-top"><b>${l.name}</b><span class="score">🔥 ${l.score}<span class="ftag p3" style="margin-left:4px">F8</span></span><time>${l.time}</time></div>
+          <div class="lc-top"><b>${l.name}</b><span class="bucket ${l.bucket}">${BUCKET_LABEL[l.bucket]}</span><time>${l.time}</time></div>
           <div class="lc-snippet">${l.snippet}</div>
-          <div class="lc-meta"><span class="bucket ${l.bucket}">${BUCKET_LABEL[l.bucket]}</span><span class="lc-next">⚡ ${l.next.label.length > 38 ? l.next.label.slice(0, 38) + '…' : l.next.label}</span></div>
+          <div class="lc-next">${l.next.short || l.next.label}</div>
         </div>
         ${l.unread ? '<span class="unread-dot"></span>' : ''}
       </button>`).join('');
@@ -423,7 +423,7 @@ function sendMessage() {
 
 function markDone() {
   const l = lead();
-  l.next = { label: 'Log the outcome & set a reminder', why: 'Generated after you completed the previous action — keeps the lead moving.', due: 'Tomorrow' };
+  l.next = { label: 'Log the outcome & set a reminder', short: 'Log outcome', why: 'Generated after you completed the previous action — keeps the lead moving.', due: 'Tomorrow' };
   render();
   toast('Action completed — next action regenerated (F3)');
 }

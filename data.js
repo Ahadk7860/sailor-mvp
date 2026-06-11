@@ -13,7 +13,7 @@ const LEADS = [
       text: 'Pre-approved buyer relocating from London in July. Wants a furnished 2BR with marina view; prefers higher floors. Asked twice about service charges — price-sensitive on fees.',
       facts: ['Pre-approved mortgage', 'Relocating July', 'Wants furnished', 'High floor', 'Fee-sensitive']
     },
-    next: { label: 'Send Marina View brochure & propose Saturday viewing', why: 'Lead asked about availability 2h ago and offered a concrete time window — highest-intent signal in your pipeline.', due: 'Today' },
+    next: { label: 'Send Marina View brochure & propose Saturday viewing', short: 'Send brochure', why: 'Lead asked about availability 2h ago and offered a concrete time window — highest-intent signal in your pipeline.', due: 'Today' },
     suggestions: [
       "Hi Sarah! Yes, the Marina View 2BR is still available 😊 I'd love to show it to you — would Saturday 11am or 2pm work?",
       "Great timing Sarah — it's available and there's been strong interest this week. Sending the brochure now; shall I pencil you in for Saturday?",
@@ -37,7 +37,7 @@ const LEADS = [
       text: 'Cash buyer, viewing confirmed for tomorrow 4pm at Burj Vista. Decision-maker is his wife who joins by video call. Wants quick close.',
       facts: ['Cash buyer', 'Viewing tomorrow 4pm', 'Wife joins via video', 'Quick close']
     },
-    next: { label: 'Confirm tomorrow’s 4pm viewing & send location pin', why: 'Viewing is in <24h — reminder rule 6b will auto-fire tonight unless you confirm manually first.', due: 'Today' },
+    next: { label: 'Confirm tomorrow’s 4pm viewing & send location pin', short: 'Confirm viewing', why: 'Viewing is in <24h — reminder rule 6b will auto-fire tonight unless you confirm manually first.', due: 'Today' },
     suggestions: [
       'Perfect James, 4pm tomorrow at Burj Vista is confirmed ✅ Just bring your Emirates ID. I’ll send the location pin shortly.',
       'Confirmed for 4pm! Nothing needed from you — I’ll have the floor plans and payment options printed. See you at the lobby.',
@@ -58,7 +58,7 @@ const LEADS = [
       text: 'First-time buyer comparing JVC townhouses. Sent brochure yesterday; she usually replies within a day. Mentioned school proximity matters.',
       facts: ['First-time buyer', 'Needs school nearby', 'Comparing 3 options']
     },
-    next: { label: 'Wait for reply — auto follow-up in 4h', why: 'Brochure sent 20h ago with no response. Rule 6a fires a polite nudge at the 24h mark.', due: 'Auto · 13:00' },
+    next: { label: 'Wait for reply — auto follow-up in 4h', short: 'Awaiting reply', why: 'Brochure sent 20h ago with no response. Rule 6a fires a polite nudge at the 24h mark.', due: 'Auto · 13:00' },
     suggestions: [
       'Hi Priya! Just checking you received the JVC brochure — happy to answer anything about the schools nearby 😊',
       'Hi Priya, a similar townhouse in Arjan just listed 40k lower — want me to send it across for comparison?',
@@ -79,7 +79,7 @@ const LEADS = [
       text: 'Brand-new inquiry from a listing ad. No qualification data yet — budget, timeline and financing all unknown.',
       facts: ['Source: listing ad', 'Unqualified']
     },
-    next: { label: 'Reply with price + ask 2 qualifying questions', why: 'New leads contacted within 5 minutes are 9x more likely to convert. Qualify budget and timeline in the first reply.', due: 'Now' },
+    next: { label: 'Reply with price + ask 2 qualifying questions', short: 'Reply & qualify', why: 'New leads contacted within 5 minutes are 9x more likely to convert. Qualify budget and timeline in the first reply.', due: 'Now' },
     suggestions: [
       'Wa alaikum salam Mohammed! The Garden Homes villa is AED 12.5M. Are you looking to move in yourself, or is this an investment?',
       'Salam! It’s listed at AED 12.5M — happy to arrange a private viewing. May I ask your ideal budget range so I can also line up alternatives?',
@@ -99,7 +99,7 @@ const LEADS = [
       text: 'In active negotiation — offered 2.95M against 3.3M asking. Waiting on seller counter. Has sold her previous property already.',
       facts: ['Offer made: 2.95M', 'Awaiting seller counter', 'Chain-free']
     },
-    next: { label: 'Chase seller for counter-offer before Thursday', why: 'You committed to a Thursday deadline. Negotiation-stage leads churn fast when deadlines slip.', due: 'Thu' },
+    next: { label: 'Chase seller for counter-offer before Thursday', short: 'Chase counter-offer', why: 'You committed to a Thursday deadline. Negotiation-stage leads churn fast when deadlines slip.', due: 'Thu' },
     suggestions: [
       'Hi Elena, quick update — the seller is reviewing your offer with their bank and I expect a response tomorrow. Holding them to it!',
       'Elena — pushed the seller again this morning. If they don’t counter by Thursday I have two similar villas we should look at as leverage.',
@@ -119,7 +119,7 @@ const LEADS = [
       text: 'Investor gone quiet after receiving ROI numbers. Rule 6c re-engagement fires today with a new-listing hook.',
       facts: ['Investor (ROI-driven)', 'Went quiet 3 days ago', 'Asked about rental yields']
     },
-    next: { label: 'Auto re-engagement firing today', why: 'Silent for 3 days — rule 6c sends a new JLT listing with 8.1% yield as a re-spark.', due: 'Auto · 17:00' },
+    next: { label: 'Auto re-engagement firing today', short: 'Auto re-engaging', why: 'Silent for 3 days — rule 6c sends a new JLT listing with 8.1% yield as a re-spark.', due: 'Auto · 17:00' },
     suggestions: [
       'Hi David — a 1BR in JLT Cluster D just listed at 870K with a tenant in place paying 71K/yr (8.1% yield). Worth a look?',
       'David, JLT prices ticked up 2% this month — the units we discussed are appreciating. Want fresh numbers?',
@@ -140,7 +140,7 @@ const LEADS = [
       text: 'New rental inquiry. Note: rental lead — different commission profile; qualify move-in date and budget.',
       facts: ['Rental lead', 'Family-sized unit']
     },
-    next: { label: 'Reply with 2 matching rentals + ask move-in date', why: 'Rental leads decide in days, not weeks — speed wins.', due: 'Now' },
+    next: { label: 'Reply with 2 matching rentals + ask move-in date', short: 'Send rentals', why: 'Rental leads decide in days, not weeks — speed wins.', due: 'Now' },
     suggestions: [
       'Hi Fatima! Yes — I have two 3BRs in Mirdif at 95K and 110K/yr. When are you looking to move in?',
       'Hello Fatima! Lovely options in Mirdif right now. Is your budget closer to 90K or 110K so I send the right ones?',
@@ -160,7 +160,7 @@ const LEADS = [
       text: 'German non-resident buyer blocked on financing knowledge. Needs mortgage guidance before he’ll progress — connect him with a broker.',
       facts: ['Non-resident (Germany)', 'Needs mortgage broker', 'Blocked on financing']
     },
-    next: { label: 'Intro to mortgage broker (non-resident desk)', why: 'Lead has been blocked on the same financing question for 26h — unblocking it is the only path to a viewing.', due: 'Today' },
+    next: { label: 'Intro to mortgage broker (non-resident desk)', short: 'Intro mortgage broker', why: 'Lead has been blocked on the same financing question for 26h — unblocking it is the only path to a viewing.', due: 'Today' },
     suggestions: [
       'Hi Tom! Non-residents can typically finance 50–60% here. I work with a broker who specialises in German buyers — shall I connect you?',
       'Good question Tom — you’d qualify for up to 60% LTV. I’ll intro you to our mortgage partner today so you have real numbers by Friday.',
