@@ -535,6 +535,16 @@ function setMode(mode) {
   $('#proto-view').hidden = mode !== 'proto';
   $('#flow-view').hidden = mode !== 'flow';
   $('#spec-view').hidden = mode !== 'spec';
+
+  // Auto-scroll to the relevant section heading once the view is visible.
+  const target = mode === 'flow' ? $('#flow-view .flow-intro h2')
+               : mode === 'spec' ? $('#spec-doc h1')
+               : null;
+  if (target) {
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  } else {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
 }
 $('#modes').addEventListener('click', (e) => {
   const b = e.target.closest('button');

@@ -339,7 +339,7 @@ body.hide-ftags .ftag{display:none}
 
 /* ---------- flow map ---------- */
 .flow-intro{max-width:1100px;margin:28px auto 8px;padding:0 32px}
-.flow-intro h2{font-size:24px;margin-bottom:6px}
+.flow-intro h2{font-size:24px;margin-bottom:6px;scroll-margin-top:85px}
 .flow-intro p{color:var(--muted);font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .flow-canvas{position:relative;width:1240px;height:880px;margin:12px auto 60px}
 .flow-canvas svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
@@ -357,7 +357,7 @@ body.hide-ftags .ftag{display:none}
 
 /* ---------- build spec ---------- */
 .spec-doc{max-width:880px;margin:36px auto 80px;padding:0 32px}
-.spec-doc h1{font-size:30px;letter-spacing:-.02em;margin-bottom:6px}
+.spec-doc h1{font-size:30px;letter-spacing:-.02em;margin-bottom:6px;scroll-margin-top:85px}
 .spec-doc .lede{font-size:16px;color:var(--muted);margin-bottom:30px}
 .spec-doc h2{font-size:21px;margin:38px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--border)}
 .spec-doc h3{font-size:16px;margin:22px 0 8px}
